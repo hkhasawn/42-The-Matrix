@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "the-matrix"
+version = "0.1.0"
+description = "Matrix data analysis"
+authors = ["hkhasawn"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+numpy = "*"
+pandas = "*"
+matplotlib = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
